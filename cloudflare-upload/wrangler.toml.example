@@ -1,0 +1,8 @@
+name = "nadeli"
+compatibility_date = "2024-11-01"
+# برای اجرای API روی Cloudflare Pages باید پروژه با حالت Worker/Advanced Mode ساخته شود.
+# bindingها را در داشبورد Cloudflare هم می‌توانید بسازید:
+# Pages > پروژه nadeli > Settings > Bindings
+# NADLI_KV = KV namespace
+# NADLI_DB = D1 database (اختیاری؛ اگر D1 نساختید، KV کافی است)
+# ADMIN_PASSWORD = رمز پنل مدیریت (Environment variable، نوع Text)
